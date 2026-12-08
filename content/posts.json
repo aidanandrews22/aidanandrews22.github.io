@@ -1,5 +1,23 @@
 [
   {
+    "id": "why-looking-again",
+    "title": "Why Looking Again Works: A Causal Audit of Training-Free Visual Tool Use",
+    "date": "2026-12-01",
+    "tags": ["arXiv", "VLMs", "ML", "Research", "Pub"],
+    "summary": "When a vision-language model crops an image and looks again, its accuracy often goes up. I tested why with frozen replay: keep the model's history fixed and change only what the tool returns. The key finding: the crop's pixels carry the gain, not the tool call's text, and most of it comes from compaction, the target filling the frame. Preregistered.",
+    "content": "https://arxiv.org/pdf/2612.08138",
+    "type": "pdf"
+  },
+  {
+    "id": "transformers-control-cdc",
+    "title": "How do Transformers Perform Low-Level Control In-Context?",
+    "date": "2026-11-05",
+    "tags": ["arXiv", "IEEE CDC", "Control", "Research", "Pub"],
+    "summary": "Second author, with Ebonye Smith and Gireeja Ranade at UC Berkeley. Can a GPT-2-style transformer stabilize an unstable system it only knows from context, with no parameter information? On cartpole and acrobot we found the training techniques that make low-level control work: in-context control is possible, improves as context grows, and generalizes to out-of-distribution systems. Accepted to IEEE CDC 2026.",
+    "content": "https://arxiv.org/pdf/2611.07291",
+    "type": "pdf"
+  },
+  {
     "id": "398-final",
     "title": "Humanoid Manipulation with Vision-Language-Action Models (ECE 398 Final Paper)",
     "date": "2025-12-20",
